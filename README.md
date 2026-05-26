@@ -2,6 +2,24 @@
 
 ## Horkun Yaroslav
 
+# Mobile App License Lab
+
+This is a React Native project for the mobile application development course.
+
+## License
+
+This project is licensed under the MIT License.
+
+See the [LICENSE](./LICENSE) file for details.
+
+## License compatibility
+
+Dependency licenses were checked using license-checker.
+
+Most dependencies use permissive licenses such as MIT, ISC, BSD, Apache-2.0, BSD-2-Clause, BSD-3-Clause, and Unlicense.
+
+No critical license conflicts were found.
+
 ## Скріншоти
 
 ![1](screenshots/scr1.png)
